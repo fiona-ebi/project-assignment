@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+ background-image: 
+    linear-gradient(
+      rgba(249, 249, 249, 0.6),
+      rgba(249, 249, 249, 0.6)
+    ),
+    url("background.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+/* =====================
+   Content Elevation
+===================== */
+header,
+nav,
+main,
+footer {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+/* =====================
+   Header
+===================== */
+header {
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+header h1 {
+  font-size: 3rem;
+  letter-spacing: -1px;
+}
+
+header p {
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+/* =====================
+   Navigation
+===================== */
+nav {
+  background-color: #111;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+/* =====================
+   Main Layout
+===================== */
+main {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+/* =====================
+   Featured Section
+===================== */
+section:first-of-type article {
+  background-color: #ffffff;
+  padding: 1.5rem;
+}
+
+section:first-of-type h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* =====================
+   Articles
+===================== */
+article header h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+article header p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+/* =====================
+   Images
+===================== */
+figure {
+  margin: 1.5rem 0;
+}
+
+figure img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+/* =====================
+   Latest Articles Section
+===================== */
+section:last-of-type article {
+  background-color: #ffffff;
+  padding: 1rem;
+  margin-bottom: 2rem;
+}
+
+section:last-of-type article figure img {
+  height: 200px;
+}
+
+/* =====================
+   Footer
+===================== */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #111;
+  color: #ffffff;
+  margin-top: 4rem;
+}
+
+/* =====================
+   Responsive Design
+===================== */
+@media (max-width: 768px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  figure img {
+    height: 250px;
+  }
+}
+/* =====================
+   Typography Upgrade
+===================== */
+body {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+article p {
+  font-size: 1.05rem;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+section > h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.9rem;
+  color: #999;
+}
+/* =====================
+   Featured Article Hero
+===================== */
+section:first-of-type article {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+section:first-of-type article header h3 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+/* =====================
+   Article Cards
+===================== */
+section:last-of-type article {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:last-of-type article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+/* =====================
+   Image Enhancement
+===================== */
+figure img {
+  border-radius: 6px;
+}
+/* =====================
+   Spacing Refinement
+===================== */
+main {
+  gap: 4rem;
+}
+
+section:last-of-type {
+  display: grid;
+  gap: 2rem;
+}
